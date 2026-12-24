@@ -11,7 +11,7 @@ Installation is described in [github-marketplace-installation.md](github-marketp
 ```
 
 - Needs: a project name. The target folder must be empty or absent and outside the plugin.
-- Produces: the workspace folders and `workspace.json`.
+- Produces: the workspace folders, `workspace.json` and `input/project-brief.md` for you to fill in (see "Designing step by step" in the [README](../README.md)).
 - State: `initialized`.
 
 ## ingest

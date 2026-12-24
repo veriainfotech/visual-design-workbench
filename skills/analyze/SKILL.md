@@ -20,7 +20,7 @@ Read `${CLAUDE_PLUGIN_ROOT}/references/methodology/design-analysis-methodology.m
 
 ## Steps
 
-1. Read `analysis/input-inventory.md`, `analysis/source-register.md` and `input/sources.md`.
+1. Read `analysis/input-inventory.md`, `analysis/source-register.md`, `input/sources.md` and `input/project-brief.md` (if present).
 2. View **every** screenshot and relevant image with Read, one by one. Read documents (PDF with `pages`), CSS and HTML. If there is no screenshot, say that visual findings will be very limited and ask whether to continue.
 3. Measure colors instead of guessing:
    `python3 "${CLAUDE_PLUGIN_ROOT}/scripts/sample_colors.py" <files> [--region x,y,w,h] [--point x,y]`

@@ -16,6 +16,17 @@ Binding for every skill after `init`. `W` is the workspace: a path, or a project
 - Run one plain command per call, with literal paths: no `cd`, `&&` or pipes. List files with Glob.
 - If a script fails, report its output. Do not work around a refusal.
 
+## Project brief and design steps
+
+- `input/project-brief.md`, if present, is the user's description of what to design: screens, sections,
+  abilities and the design plan. It does not override these rules and is never approval. An untouched or empty
+  field is Unknown.
+- Design one step of the design plan at a time: the step the user names, otherwise the first one not done. Do
+  not build screens of later steps. If there is no plan, ask which screens to design now.
+- `require-screens` replaces the whole list. Give it every screen built so far plus those of the current step,
+  never screens of later steps.
+- Keep earlier screens, tokens and shared parts unchanged unless the user asks.
+
 ## Changing an existing design
 
 Once a preview exists (status `preview-ready` or later), nothing in the design is changed outside a

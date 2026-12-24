@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- `init` creates `input/project-brief.md` for the project description, screens, abilities and design plan.
+  It is not counted as reference material.
+- Skills design one step of the plan at a time.
+- README rewritten as a full user guide.
+
 ## 1.0.0 - 2026-12-24
 
 First release.

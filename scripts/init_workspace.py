@@ -24,6 +24,7 @@ def init_workspace(name: str, path: str | None = None, language: str = "en") -> 
     values = {"PROJECT_NAME": name, "CREATED_AT": created}
     for template, destination in [
         ("workspace/sources.md", "input/sources.md"),
+        ("workspace/project-brief.md", "input/project-brief.md"),
         ("workspace/feedback.md", "review/feedback.md"),
         ("workspace/revision-log.md", "review/revision-log.md"),
         ("workspace/known-issues.md", "review/known-issues.md"),

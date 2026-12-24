@@ -20,7 +20,7 @@ If the status is `preview-ready` or later, a design already exists: use `/visual
 
 ## Steps
 
-1. Read all of `analysis/`. Resolve contradictions deliberately and record the choice as Assumed.
+1. Read all of `analysis/` and `input/project-brief.md` (if present); cover the shared parts and components its screens need. Resolve contradictions deliberately and record the choice as Assumed.
 2. Create `design-system/tokens.json` from `${CLAUDE_PLUGIN_ROOT}/templates/design-system/tokens.template.json`. Every value comes from the analysis or is a stated proposal. Cover colors, typography, font sizes, weights, line heights, spacing, radius, border widths, shadows, z-index, breakpoints, container widths and component dimensions, with semantic names. Fill `$provenance`.
 3. Create, using the skeletons in `templates/design-system/`:
    - `design-tokens.md` (same values, with evidence)

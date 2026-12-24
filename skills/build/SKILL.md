@@ -20,7 +20,7 @@ Read `${CLAUDE_PLUGIN_ROOT}/references/preview/static-preview-guidelines.md` and
 
 ## Steps
 
-1. Settle the screen list from the arguments, `input/sources.md` and the references. Ask if it is unclear. Record it: `python3 "${CLAUDE_PLUGIN_ROOT}/scripts/workspace_state.py" require-screens W <id> ...`
+1. Settle the screen list of the current design step (see the ground rules) from the arguments, `input/project-brief.md`, `input/sources.md` and the references. Ask if it is unclear. Record it: `python3 "${CLAUDE_PLUGIN_ROOT}/scripts/workspace_state.py" require-screens W <id> ...`
 2. Generate variables: `python3 "${CLAUDE_PLUGIN_ROOT}/scripts/generate_tokens_css.py" W`
 3. Using the skeletons in `${CLAUDE_PLUGIN_ROOT}/templates/preview/`, write into `preview/`:
    `index.html`, `design-system.html`, `components.html`, `styles.css`, `screens/<id>.html` (from `screen.html`) and `manifest.json`.

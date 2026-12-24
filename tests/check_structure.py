@@ -26,6 +26,7 @@ scripts/create_release.py scripts/workspace_state.py scripts/revision.py scripts
 scripts/generate_tokens_css.py scripts/sample_colors.py scripts/vdw_common.py scripts/vdw_images.py
 tests/check_structure.py tests/check_english_only.py tests/test_scripts.py tests/plugin-validation.md
 examples/sample-workspace/workspace.json
+templates/workspace/project-brief.md
 """.split()
 
 for rel in REQUIRED:

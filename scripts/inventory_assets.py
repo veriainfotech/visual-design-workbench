@@ -36,7 +36,7 @@ def scan(root: Path) -> Dict[str, Any]:
         files.append({"path": rel, "category": category, "bytes": path.stat().st_size,
                       "width": size[0] if size else None, "height": size[1] if size else None,
                       "sha256": digest, "note": note})
-    references = [f for f in files if f["path"] != "sources.md" and f["category"] != "unsupported"
+    references = [f for f in files if f["path"] not in ("sources.md", "project-brief.md") and f["category"] != "unsupported"
                   and not f["path"].endswith("retrieval.json")]
     return {"generated_at": c.now_iso(), "root": str(root), "file_count": len(files),
             "reference_count": len(references),

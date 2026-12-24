@@ -90,6 +90,11 @@ class CliTests(unittest.TestCase):
 
 
 class WorkspaceTests(TempCase):
+    def test_project_brief_is_created_and_is_not_a_reference(self) -> None:
+        ws = self.new_workspace()
+        self.assertTrue((ws / "input/project-brief.md").is_file())
+        self.assertEqual(inventory_assets.scan(ws / "input")["reference_count"], 0)
+
     def test_init_creates_valid_workspace(self) -> None:
         ws = self.new_workspace()
         data = c.load_workspace(ws)
