@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "workspace_id": "87f43083-e670-4c62-aea1-b2161f4f000e",
+  "project_name": "Sample Project",
+  "project_slug": "sample-project",
+  "created_at": "2026-12-24T06:49:01+00:00",
+  "updated_at": "2026-12-24T06:49:01+00:00",
+  "output_language": "en",
+  "status": "initialized",
+  "current_revision": 0,
+  "open_revision": null,
+  "approval": {
+    "status": "not-approved",
+    "version": null,
+    "approved_at": null,
+    "release_path": null,
+    "manifest_sha256": null
+  },
+  "releases": [],
+  "required_screens": [],
+  "reference_sources": [],
+  "history": [
+    {
+      "at": "2026-12-24T06:49:01+00:00",
+      "from": null,
+      "to": "initialized",
+      "revision": 0,
+      "note": "workspace created"
+    }
+  ]
+}

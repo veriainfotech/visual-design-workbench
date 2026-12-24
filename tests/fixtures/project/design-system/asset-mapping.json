@@ -1,0 +1,14 @@
+{
+  "assets": [
+    {
+      "name": "logo",
+      "path": "preview/assets/logo.svg",
+      "source": "input/assets/logo.svg",
+      "usage": "header",
+      "screens": [
+        "home"
+      ],
+      "components": []
+    }
+  ]
+}

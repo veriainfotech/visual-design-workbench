@@ -1,0 +1,14 @@
+{
+  "name": "veria-design",
+  "description": "Visual design analysis, design system extraction, static UI previews, design revisions, approval, and implementation handoff for Claude Code",
+  "owner": {
+    "name": "veria"
+  },
+  "plugins": [
+    {
+      "name": "visual-design-workbench",
+      "source": "./",
+      "description": "Local-first visual design reference analysis, reusable design systems, static graphical previews, design revision management, and implementation-ready handoff."
+    }
+  ]
+}

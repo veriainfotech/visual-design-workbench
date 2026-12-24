@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="{{lang}}" dir="{{ltr or rtl}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design System — {{PROJECT_NAME}}</title>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="vdw-nav" aria-label="Preview">
+    <a href="index.html">Overview</a>
+    <a href="design-system.html">Design System</a>
+    <a href="components.html">Component Library</a>
+    <a href="index.html#screens">Screen Gallery</a>
+    <a href="index.html#references">Reference Information</a>
+  </nav>
+  <main class="vdw-page">
+    <h1>Design System</h1>
+    <section class="vdw-block" data-showcase="colors"><h2>Colors</h2>{{colors samples built from tokens}}</section>
+    <section class="vdw-block" data-showcase="typography"><h2>Typography</h2>{{typography samples built from tokens}}</section>
+    <section class="vdw-block" data-showcase="spacing"><h2>Spacing</h2>{{spacing samples built from tokens}}</section>
+    <section class="vdw-block" data-showcase="borders"><h2>Borders</h2>{{borders samples built from tokens}}</section>
+    <section class="vdw-block" data-showcase="shadows"><h2>Shadows</h2>{{shadows samples built from tokens}}</section>
+    <section class="vdw-block" data-showcase="buttons"><h2>Buttons</h2>{{buttons samples built from tokens}}</section>
+    <section class="vdw-block" data-showcase="forms"><h2>Forms</h2>{{forms samples built from tokens}}</section>
+    <section class="vdw-block" data-showcase="cards"><h2>Cards</h2>{{cards samples built from tokens}}</section>
+    <section class="vdw-block" data-showcase="navigation"><h2>Navigation</h2>{{navigation samples built from tokens}}</section>
+    <section class="vdw-block" data-showcase="badges"><h2>Badges</h2>{{badges samples built from tokens}}</section>
+    <section class="vdw-block" data-showcase="tables"><h2>Tables</h2>{{tables samples built from tokens}}</section>
+    <section class="vdw-block" data-showcase="modals"><h2>Modals</h2>{{modals samples built from tokens}}</section>
+  </main>
+</body>
+</html>

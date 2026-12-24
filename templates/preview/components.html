@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="{{lang}}" dir="{{ltr or rtl}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Component Library — {{PROJECT_NAME}}</title>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="vdw-nav" aria-label="Preview">
+    <a href="index.html">Overview</a>
+    <a href="design-system.html">Design System</a>
+    <a href="components.html">Component Library</a>
+    <a href="index.html#screens">Screen Gallery</a>
+    <a href="index.html#references">Reference Information</a>
+  </nav>
+  <main class="vdw-page">
+    <h1>Component Library</h1>
+    <section class="vdw-block" data-component="{{component-id}}"><h2>{{Component name}}</h2>{{every variant and state}}</section>
+  </main>
+</body>
+</html>

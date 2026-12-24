@@ -1,0 +1,18 @@
+{
+  "screens": [
+    {
+      "id": "home",
+      "name": "Home",
+      "file": "screens/home.html",
+      "viewports": [
+        390
+      ]
+    }
+  ],
+  "components": [
+    {
+      "id": "button",
+      "name": "Button"
+    }
+  ]
+}

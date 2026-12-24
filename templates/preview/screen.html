@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="{{lang}}" dir="{{ltr or rtl}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{screen name}} — {{PROJECT_NAME}}</title>
+  <link rel="stylesheet" href="../tokens.css">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <nav class="vdw-nav" aria-label="Preview">
+    <a href="../index.html">Overview</a>
+    <a href="../design-system.html">Design System</a>
+    <a href="../components.html">Component Library</a>
+    <a href="../index.html#screens">Screen Gallery</a>
+    <a href="../index.html#references">Reference Information</a>
+  </nav>
+  <main class="vdw-stage" data-screen="{{screen-id}}">
+    <h1 class="vdw-stage__title">{{screen name}}</h1>
+    <!-- Keep one of the two frames, or both when the screen has mobile and desktop designs. -->
+    <div class="vdw-frame vdw-frame--mobile"><div class="screen">{{mobile composition}}</div></div>
+    <div class="vdw-frame vdw-frame--desktop"><div class="screen">{{desktop composition}}</div></div>
+  </main>
+</body>
+</html>

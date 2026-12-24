@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Machine-specific and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+.claude/settings.local.json
+
+# Credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+credentials*.json
+
+# Caches, logs, scratch and test output
+.cache/
+.dev-tmp/
+*.log
+*.tmp
+.coverage
+htmlcov/
+
+# User design data never belongs in the plugin repository. These patterns are
+# anchored to the root so templates/, references/, examples/ and fixtures stay tracked.
+/design-workspaces/
+/workspace.json
+/input/
+/analysis/
+/design-system/
+/preview/
+/review/
+/approved/
+/handoff/
+/screenshots/
+
+# Personal design source files
+*.fig
+*.sketch
+*.psd
+*.xd

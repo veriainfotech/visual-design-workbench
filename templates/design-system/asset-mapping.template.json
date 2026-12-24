@@ -1,0 +1,12 @@
+{
+  "assets": [
+    {
+      "name": "{{asset name}}",
+      "path": "preview/assets/{{file}}",
+      "source": "input/assets/{{file}} or 'created for this design (Assumed)'",
+      "usage": "{{what it is used for}}",
+      "screens": ["{{screen-id}}"],
+      "components": ["{{component-id}}"]
+    }
+  ]
+}

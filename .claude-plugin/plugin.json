@@ -1,0 +1,20 @@
+{
+  "name": "visual-design-workbench",
+  "displayName": "Visual Design Workbench",
+  "version": "1.0.0",
+  "description": "Local-first visual design workflow for Claude Code: reference analysis, design system extraction, static UI previews, design revisions, explicit approval and implementation handoff.",
+  "author": {
+    "name": "veria"
+  },
+  "keywords": [
+    "design",
+    "ui",
+    "ux",
+    "visual-design",
+    "design-system",
+    "components",
+    "static-preview",
+    "figma",
+    "screenshots"
+  ]
+}

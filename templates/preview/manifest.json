@@ -1,0 +1,8 @@
+{
+  "screens": [
+    {"id": "{{screen-id}}", "name": "{{screen name}}", "file": "screens/{{screen-id}}.html", "viewports": [390, 1440]}
+  ],
+  "components": [
+    {"id": "{{component-id}}", "name": "{{Component name}}"}
+  ]
+}

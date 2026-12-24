@@ -1,0 +1,24 @@
+/* Preview chrome. Design values come only from tokens.css. Add component styles below. */
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--color-background-default);
+  color: var(--color-text-primary);
+  font-family: var(--font-family-body);
+  font-size: var(--font-size-md);
+  line-height: var(--line-height-normal);
+}
+img, svg { max-width: 100%; }
+.vdw-nav { display: flex; flex-wrap: wrap; gap: var(--spacing-md); padding: var(--spacing-sm) var(--spacing-md); border-bottom: var(--border-width-thin) solid var(--color-border-default); }
+.vdw-nav a { color: inherit; }
+.vdw-page { max-width: var(--container-width-wide); margin-inline: auto; padding: var(--spacing-lg) var(--spacing-md); }
+.vdw-block { margin-block: var(--spacing-xl); }
+.vdw-stage { padding: var(--spacing-lg) var(--spacing-md); overflow-x: auto; }
+/* Viewport frames are preview targets (mobile 375/390/430, desktop 1280/1440/1920). */
+.vdw-frame { margin: 0 auto var(--spacing-xl); overflow: auto; background: var(--color-background-default); border: var(--border-width-thin) solid var(--color-border-default); container-type: inline-size; }
+.vdw-frame--mobile { width: 390px; max-width: 100%; height: 844px; border-radius: var(--border-radius-lg); }
+.vdw-frame--desktop { width: 1440px; min-height: 900px; }
+:focus-visible { outline: var(--border-width-thick) solid var(--color-focus-ring); outline-offset: 2px; }
+/* Component styles go here, followed by @container / @media rules. */
+@media (max-width: 480px) { .vdw-page { padding: var(--spacing-md) var(--spacing-sm); } }
+.btn { height: var(--component-button-height); background: var(--color-primary-main); }

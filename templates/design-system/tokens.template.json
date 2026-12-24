@@ -1,0 +1,26 @@
+{
+  "color": {
+    "primary": {"main": "{{hex}}", "light": "{{hex}}", "dark": "{{hex}}", "contrast": "{{hex}}"},
+    "secondary": {"main": "{{hex}}"},
+    "accent": {"main": "{{hex}}"},
+    "background": {"default": "{{hex}}", "surface": "{{hex}}"},
+    "border": {"default": "{{hex}}"},
+    "text": {"primary": "{{hex}}", "secondary": "{{hex}}", "disabled": "{{hex}}"},
+    "status": {"success": "{{hex}}", "warning": "{{hex}}", "error": "{{hex}}", "info": "{{hex}}"},
+    "focus": {"ring": "{{hex}}"}
+  },
+  "fontFamily": {"heading": "{{stack}}", "body": "{{stack}}", "mono": "{{stack}}"},
+  "fontSize": {"xs": "{{size}}", "sm": "{{size}}", "md": "{{size}}", "lg": "{{size}}", "xl": "{{size}}", "display": "{{size}}"},
+  "fontWeight": {"regular": "{{n}}", "medium": "{{n}}", "bold": "{{n}}"},
+  "lineHeight": {"tight": "{{n}}", "normal": "{{n}}", "relaxed": "{{n}}"},
+  "letterSpacing": {"normal": "{{size}}", "wide": "{{size}}"},
+  "spacing": {"xs": "{{size}}", "sm": "{{size}}", "md": "{{size}}", "lg": "{{size}}", "xl": "{{size}}"},
+  "borderRadius": {"sm": "{{size}}", "md": "{{size}}", "lg": "{{size}}", "pill": "{{size}}"},
+  "borderWidth": {"thin": "{{size}}", "thick": "{{size}}"},
+  "shadow": {"sm": "{{shadow}}", "md": "{{shadow}}", "lg": "{{shadow}}"},
+  "zIndex": {"base": "{{n}}", "sticky": "{{n}}", "overlay": "{{n}}", "modal": "{{n}}"},
+  "breakpoint": {"mobile": "{{size}}", "tablet": "{{size}}", "desktop": "{{size}}", "wide": "{{size}}"},
+  "containerWidth": {"content": "{{size}}", "wide": "{{size}}"},
+  "component": {"button": {"height": "{{size}}"}, "input": {"height": "{{size}}"}, "header": {"height": "{{size}}"}},
+  "$provenance": {"color.primary": "{{observed|measured|estimated|assumed|unknown}}"}
+}
